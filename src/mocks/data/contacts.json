@@ -1,0 +1,247 @@
+[
+  {
+    "id": "a1f7c6d2-9c2a-4c5d-9e3f-01a9dcb1f001",
+    "firstName": "John",
+    "lastName": "Doe",
+    "avatar": "https://i.pravatar.cc/150?u=john.doe@example.com",
+    "email": "john.doe@example.com",
+    "categories": [
+      "work"
+    ],
+    "dateOfBirth": "1990-04-12",
+    "favorite": true
+  },
+  {
+    "id": "b2e8d7a3-4a6f-4f1b-8c12-02b9eab2f002",
+    "firstName": "Anna",
+    "lastName": "Smith",
+    "avatar": "https://i.pravatar.cc/150?u=anna.smith@example.com",
+    "email": "anna.smith@example.com",
+    "categories": [
+      "friends"
+    ],
+    "dateOfBirth": "1992-09-30",
+    "favorite": false
+  },
+  {
+    "id": "c3f9e8b4-1b2d-45d2-9f41-03c8fab3f003",
+    "firstName": "Carlos",
+    "lastName": "Gomez",
+    "avatar": "https://i.pravatar.cc/150?u=carlos.gomez@example.com",
+    "email": "carlos.gomez@example.com",
+    "categories": [
+      "uni",
+      "friends"
+    ],
+    "dateOfBirth": "1995-01-18",
+    "favorite": true
+  },
+  {
+    "id": "d4a1f9c5-6e8a-4b0e-9d52-04d7bac4f004",
+    "firstName": "Emily",
+    "lastName": "Brown",
+    "avatar": "https://i.pravatar.cc/150?u=emily.brown@example.com",
+    "email": "emily.brown@example.com",
+    "categories": [
+      "work"
+    ],
+    "dateOfBirth": "1988-07-22",
+    "favorite": false
+  },
+  {
+    "id": "e5b2a0d6-7f9b-4c1f-8e63-05e6acd5f005",
+    "firstName": "Luca",
+    "lastName": "Rossi",
+    "avatar": "https://i.pravatar.cc/150?u=luca.rossi@example.com",
+    "email": "luca.rossi@example.com",
+    "categories": [
+      "friends"
+    ],
+    "dateOfBirth": "1993-11-05",
+    "favorite": false
+  },
+  {
+    "id": "f6c3b1e7-8a0c-4d2a-9f74-06f5bde6f006",
+    "firstName": "Maria",
+    "lastName": "Lopez",
+    "avatar": "https://i.pravatar.cc/150?u=maria.lopez@example.com",
+    "email": "maria.lopez@example.com",
+    "categories": [
+      "work",
+      "friends"
+    ],
+    "dateOfBirth": "1991-03-14",
+    "favorite": true
+  },
+  {
+    "id": "07d4c2f8-9b1d-4e3b-a085-07e4cef7f007",
+    "firstName": "David",
+    "lastName": "Wilson",
+    "avatar": "https://i.pravatar.cc/150?u=david.wilson@example.com",
+    "email": "david.wilson@example.com",
+    "categories": [
+      "work"
+    ],
+    "dateOfBirth": "1985-12-02",
+    "favorite": false
+  },
+  {
+    "id": "18e5d309-0c2e-4f4c-b196-08d3b0f8f008",
+    "firstName": "Sofia",
+    "lastName": "Martinez",
+    "avatar": "https://i.pravatar.cc/150?u=sofia.martinez@example.com",
+    "email": "sofia.martinez@example.com",
+    "categories": [
+      "uni"
+    ],
+    "dateOfBirth": "1998-06-09",
+    "favorite": false
+  },
+  {
+    "id": "29f6e41a-1d3f-405d-c2a7-09c2a1e9f009",
+    "firstName": "James",
+    "lastName": "Taylor",
+    "avatar": "https://i.pravatar.cc/150?u=james.taylor@example.com",
+    "email": "james.taylor@example.com",
+    "categories": [
+      "friends"
+    ],
+    "dateOfBirth": "1990-10-27",
+    "favorite": true
+  },
+  {
+    "id": "3af7f52b-2e40-416e-d3b8-10b1b2faf010",
+    "firstName": "Nina",
+    "lastName": "Kovac",
+    "avatar": "https://i.pravatar.cc/150?u=nina.kovac@example.com",
+    "email": "nina.kovac@example.com",
+    "categories": [
+      "work"
+    ],
+    "dateOfBirth": "1989-02-16",
+    "favorite": false
+  },
+  {
+    "id": "4bf8063c-3f51-427f-e4c9-11a0c3ebf011",
+    "firstName": "Tom",
+    "lastName": "Anderson",
+    "avatar": "https://i.pravatar.cc/150?u=tom.anderson@example.com",
+    "email": "tom.anderson@example.com",
+    "categories": [
+      "friends",
+      "work"
+    ],
+    "dateOfBirth": "1994-08-21",
+    "favorite": false
+  },
+  {
+    "id": "5c09174d-4062-4380-f5da-129fd4fcf012",
+    "firstName": "Laura",
+    "lastName": "Muller",
+    "avatar": "https://i.pravatar.cc/150?u=laura.muller@example.com",
+    "email": "laura.muller@example.com",
+    "categories": [
+      "uni"
+    ],
+    "dateOfBirth": "1997-05-11",
+    "favorite": true
+  },
+  {
+    "id": "6d1a285e-5173-4491-06eb-139ee50df013",
+    "firstName": "Ahmed",
+    "lastName": "Hassan",
+    "avatar": "https://i.pravatar.cc/150?u=ahmed.hassan@example.com",
+    "email": "ahmed.hassan@example.com",
+    "categories": [
+      "work"
+    ],
+    "dateOfBirth": "1987-09-03",
+    "favorite": false
+  },
+  {
+    "id": "7e2b396f-6284-45a2-17fc-149df61ef014",
+    "firstName": "Olivia",
+    "lastName": "White",
+    "avatar": "https://i.pravatar.cc/150?u=olivia.white@example.com",
+    "email": "olivia.white@example.com",
+    "categories": [
+      "friends"
+    ],
+    "dateOfBirth": "1996-12-19",
+    "favorite": true
+  },
+  {
+    "id": "8f3c4a70-7395-46b3-28ad-159ce72ff015",
+    "firstName": "Peter",
+    "lastName": "Novak",
+    "avatar": "https://i.pravatar.cc/150?u=peter.novak@example.com",
+    "email": "peter.novak@example.com",
+    "categories": [
+      "work",
+      "friends"
+    ],
+    "dateOfBirth": "1992-04-08",
+    "favorite": false
+  },
+  {
+    "id": "904d5b81-84a6-47c4-39be-169bf83ff016",
+    "firstName": "Isabella",
+    "lastName": "Ricci",
+    "avatar": "https://i.pravatar.cc/150?u=isabella.ricci@example.com",
+    "email": "isabella.ricci@example.com",
+    "categories": [
+      "uni"
+    ],
+    "dateOfBirth": "1999-01-25",
+    "favorite": false
+  },
+  {
+    "id": "a15e6c92-95b7-48d5-4acf-179af94ff017",
+    "firstName": "Daniel",
+    "lastName": "King",
+    "avatar": "https://i.pravatar.cc/150?u=daniel.king@example.com",
+    "email": "daniel.king@example.com",
+    "categories": [
+      "work"
+    ],
+    "dateOfBirth": "1986-06-17",
+    "favorite": true
+  },
+  {
+    "id": "b26f7da3-a6c8-49e6-5be0-189a0a5ff018",
+    "firstName": "Eva",
+    "lastName": "Petrov",
+    "avatar": "https://i.pravatar.cc/150?u=eva.petrov@example.com",
+    "email": "eva.petrov@example.com",
+    "categories": [
+      "friends"
+    ],
+    "dateOfBirth": "1993-03-29",
+    "favorite": false
+  },
+  {
+    "id": "c3708eb4-b7d9-4af7-6cf1-19991b6ff019",
+    "firstName": "Mark",
+    "lastName": "Johnson",
+    "avatar": "https://i.pravatar.cc/150?u=mark.johnson@example.com",
+    "email": "mark.johnson@example.com",
+    "categories": [
+      "work"
+    ],
+    "dateOfBirth": "1984-11-10",
+    "favorite": false
+  },
+  {
+    "id": "d4819fc5-c8ea-4b08-7d02-1a890c7ff020",
+    "firstName": "Clara",
+    "lastName": "Dubois",
+    "avatar": "https://i.pravatar.cc/150?u=clara.dubois@example.com",
+    "email": "clara.dubois@example.com",
+    "categories": [
+      "friends",
+      "uni"
+    ],
+    "dateOfBirth": "1995-07-01",
+    "favorite": true
+  }
+]
