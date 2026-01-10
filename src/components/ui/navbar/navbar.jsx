@@ -1,6 +1,10 @@
 import { Link, NavLink } from "react-router";
+import { useAuth } from "../../../contexts";
 
 function Navbar() {
+  const { user, logout } = useAuth();
+
+  const handleLogout = () => logout();
 
   return (
     <nav className="navbar navbar-expand-lg bg-body-tertiary">
@@ -13,10 +17,17 @@ function Navbar() {
           <ul className="navbar-nav me-auto mb-2 mb-lg-0">
           </ul>
           <ul className="navbar-nav">
-            <>
-              <li className="nav-item"><NavLink className="nav-link" to="/register">Register</NavLink></li>
-              <li className="nav-item"><NavLink className="nav-link" to="/login">Login</NavLink></li>
-            </>
+            {!user && (
+              <>
+                <li className="nav-item"><NavLink className="nav-link" to="/register">Register</NavLink></li>
+                <li className="nav-item"><NavLink className="nav-link" to="/login">Login</NavLink></li>
+              </>
+            )}
+            {user && (
+              <>
+                <li className="nav-item"><button className="nav-link" onClick={handleLogout}><i className="fa fa-sign-out"></i></button></li>
+              </>
+            )}
           </ul>
         </div>
       </div>
