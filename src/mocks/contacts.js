@@ -9,12 +9,25 @@ let contacts = localStorage.getItem(CONTACTS_LS_KEY) ? JSON.parse(localStorage.g
 
 const storeContacts = () => localStorage.setItem(CONTACTS_LS_KEY, JSON.stringify(contacts));
 
-export const handleList = http.get(`${baseApiURL}/contacts`, () => {
-  const sortedContacts = contacts.toSorted((a, b) => {
+export const handleList = http.get(`${baseApiURL}/contacts`, ({ request }) => {
+  const url = new URL(request.url)
+  const name = url.searchParams.get('name');
+
+  console.log(name);
+
+  let filteredContacts = contacts;
+  if (name && name !== '') {
+    filteredContacts = contacts.filter(({ firstName, lastName }) =>
+      firstName.toLowerCase().includes(name) || lastName.toLowerCase().includes(name)
+    );
+  }
+
+  const sortedContacts = filteredContacts.toSorted((a, b) => {
     if (a.favorite !== b.favorite) return b.favorite - a.favorite;
     return a.firstName.localeCompare(b.firstName);
   });
-  return HttpResponse.json(sortedContacts)
+
+  return HttpResponse.json(sortedContacts);
 });
 
 export const handleDelete = http.delete(`${baseApiURL}/contacts/:id`, ({ params }) => {

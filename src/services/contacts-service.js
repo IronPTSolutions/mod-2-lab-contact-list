@@ -9,7 +9,7 @@ http.interceptors.response.use(
   (error) => Promise.reject(error)
 );
 
-export const list = () => http.get('/contacts');
+export const list = (nameOrLastName) => http.get(`/contacts`, { params: { name: nameOrLastName }});
 
 export const create = (contact) => http.post('/contacts', contact);
 

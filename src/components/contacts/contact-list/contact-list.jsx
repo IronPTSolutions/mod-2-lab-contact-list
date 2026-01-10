@@ -3,18 +3,18 @@ import * as ContactsService from "../../../services/contacts-service";
 import ContactItem from "../contact-item/contact-item";
 import { useReload } from "../../../hooks";
 
-function ContactList() {
+function ContactList({ nameOrLastName }) {
   const [contacts, setContacts] = useState();
   const { reload, toggleReload } = useReload();
 
   useEffect(() => {
     async function fetch() {
-      const contacts = await ContactsService.list();
+      const contacts = await ContactsService.list(nameOrLastName);
       setContacts(contacts);
     }
 
     fetch();
-  }, [reload]);
+  }, [reload, nameOrLastName]);
 
   const handleDeleteContact = async (id) => {
     await ContactsService.remove(id);
