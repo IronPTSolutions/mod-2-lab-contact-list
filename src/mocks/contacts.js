@@ -1,7 +1,7 @@
 import { http, HttpResponse } from 'msw';
 import DefaultContacts from './data/contacts.json';
 
-const baseApiURL = 'https://mycontactslabs.org/api/v1';
+const baseApiURL = import.meta.env.VITE_API_BASE_URL;
 
 const CONTACTS_LS_KEY = 'contacts-db';
 
@@ -12,8 +12,6 @@ const storeContacts = () => localStorage.setItem(CONTACTS_LS_KEY, JSON.stringify
 export const handleList = http.get(`${baseApiURL}/contacts`, ({ request }) => {
   const url = new URL(request.url)
   const name = url.searchParams.get('name');
-
-  console.log(name);
 
   let filteredContacts = contacts;
   if (name && name !== '') {

@@ -1,6 +1,6 @@
 import { http, HttpResponse } from 'msw';
 
-const baseApiURL = 'https://mycontactslabs.org/api/v1';
+const baseApiURL = import.meta.env.VITE_API_BASE_URL;
 
 const USERS_LS_KEY = 'users-db';
 
