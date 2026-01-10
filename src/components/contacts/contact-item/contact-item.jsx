@@ -41,8 +41,8 @@ function ContactItem({ contact, accordionParentId, onDelete, onToggleFav }) {
         <div className="accordion-body d-flex gap-1 flex-wrap">
           <div><i className="fa fa-phone me-1 fa-fw text-secondary"></i> {contact.phoneNumber}</div>
           <div><i className="fa fa-envelope me-1 fa-fw text-secondary"></i> {contact.email}</div>
-          <div><i className="fa fa-birthday-cake me-1 fa-fw text-secondary"></i> {contact.dateOfBirth}</div>
-          <div><i className="fa fa-tags me-1 fa-fw text-secondary"></i> {contact.categories.map((category) => (<span key={category} className="badge text-bg-success me-1">{category}</span>))}</div>
+          {contact.dateOfBirth && (<div><i className="fa fa-birthday-cake me-1 fa-fw text-secondary"></i> {contact.dateOfBirth}</div>)}
+          {contact.categories && (<div><i className="fa fa-tags me-1 fa-fw text-secondary"></i> {contact.categories?.map((category) => (<span key={category} className="badge text-bg-success me-1">{category}</span>))}</div>)}
         </div>
       </div>
     </div>

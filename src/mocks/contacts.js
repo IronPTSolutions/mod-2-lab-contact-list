@@ -49,3 +49,14 @@ export const handleEdit = http.patch(`${baseApiURL}/contacts/:id`, async ({ para
   storeContacts();
   return HttpResponse.json(editedContact)
 });
+
+export const handleCreate = http.post(`${baseApiURL}/contacts`, async ({ request }) => {
+  const contact = await request.clone().json();
+  contact.id = self.crypto.randomUUID();
+  contact.email = contact.email.trim().toLowerCase();
+  contact.avatar = `https://i.pravatar.cc/150?u=${contact.email}`;
+  contact.favorite = false;
+  contacts.push(contact);
+  storeContacts();
+  return HttpResponse.json(contact, { status: 201 });
+});

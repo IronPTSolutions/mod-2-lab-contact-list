@@ -25,6 +25,7 @@ function Navbar() {
             )}
             {user && (
               <>
+                <li className="nav-item"><NavLink className="nav-link" to="/create-contact"><i className="fa fa-plus"></i></NavLink></li>
                 <li className="nav-item"><button className="nav-link" onClick={handleLogout}><i className="fa fa-sign-out"></i></button></li>
               </>
             )}
