@@ -9,7 +9,12 @@ function HomePage() {
   const handleFinderChange = (nameOrLastName) => setNameOrLastName(nameOrLastName);
 
   return (
-    <PageLayout>
+    <PageLayout
+      jumbotron={{
+        title: 'Your Contacts, Simplified',
+        subtitle: 'Organize, segment, and access your contacts all in one place.'
+      }}
+    >
       <ContactFinder onChange={handleFinderChange}/>
       <ContactList nameOrLastName={nameOrLastName} />
     </PageLayout>

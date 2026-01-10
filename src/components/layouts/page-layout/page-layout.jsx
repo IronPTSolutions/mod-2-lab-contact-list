@@ -1,9 +1,13 @@
+import { Jumbotron } from "../../ui";
 
-function PageLayout({ children }) {
+function PageLayout({ children, jumbotron }) {
   return (
-    <div className="container py-3">
-      {children}
-    </div>
+    <>
+      {jumbotron && (<Jumbotron {...jumbotron} />)}
+      <div className="container py-3">
+        {children}
+      </div>
+    </>
   )
 }
 

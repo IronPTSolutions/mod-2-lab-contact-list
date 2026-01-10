@@ -1,22 +1,26 @@
 import { Route, Routes } from "react-router";
 import { CreateContactPage, HomePage, LoginPage, RegisterPage } from "./pages";
-import { Navbar } from "./components/ui";
+import { Footer, Navbar } from "./components/ui";
 import { PrivateRoute } from "./guards";
 
 function App() {
   return (
     <>
-      <Navbar />
-      
-      <Routes>
-        <Route path="/" element={<PrivateRoute><HomePage /></PrivateRoute>} />
+      <main className="flex-shrink-0">
+        <Navbar />
+        
+        <Routes>
+          <Route path="/" element={<PrivateRoute><HomePage /></PrivateRoute>} />
 
-        <Route path="/create-contact" element={<PrivateRoute><CreateContactPage /></PrivateRoute>} />
+          <Route path="/create-contact" element={<PrivateRoute><CreateContactPage /></PrivateRoute>} />
 
-        <Route path="/register" element={<RegisterPage />} />
-        <Route path="/login" element={<LoginPage />} />
+          <Route path="/register" element={<RegisterPage />} />
+          <Route path="/login" element={<LoginPage />} />
 
-      </Routes>
+        </Routes>
+      </main>
+
+      <Footer className="mt-auto" />
     </>
   )
 }
