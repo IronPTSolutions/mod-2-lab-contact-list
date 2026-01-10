@@ -5,6 +5,36 @@ const baseApiURL = 'https://mycontactslabs.org/api/v1';
 
 const CONTACTS_LS_KEY = 'contacts-db';
 
-const contacts = localStorage.getItem(CONTACTS_LS_KEY) ? JSON.parse(localStorage.getItem(CONTACTS_LS_KEY)) : DefaultContacts;
+let contacts = localStorage.getItem(CONTACTS_LS_KEY) ? JSON.parse(localStorage.getItem(CONTACTS_LS_KEY)) : DefaultContacts;
 
-export const handleList = http.get(`${baseApiURL}/contacts`, () => HttpResponse.json(contacts));
+const storeContacts = () => localStorage.setItem(CONTACTS_LS_KEY, JSON.stringify(contacts));
+
+export const handleList = http.get(`${baseApiURL}/contacts`, () => {
+  const sortedContacts = contacts.toSorted((a, b) => {
+    if (a.favorite !== b.favorite) return b.favorite - a.favorite;
+    return a.firstName.localeCompare(b.firstName);
+  });
+  return HttpResponse.json(sortedContacts)
+});
+
+export const handleDelete = http.delete(`${baseApiURL}/contacts/:id`, ({ params }) => {
+  const { id } = params;
+  contacts = contacts.filter((contact) => contact.id !== id);
+  storeContacts();
+  return HttpResponse.json({}, { status: 204 })
+});
+
+export const handleEdit = http.patch(`${baseApiURL}/contacts/:id`, async ({ params, request }) => {
+  const { id } = params;
+  const contactEditData = await request.clone().json();
+  let editedContact;
+  contacts = contacts.map((contact) => {
+    if (contact.id === id) {
+      contact = { ...contact, ...contactEditData }
+      editedContact = contact;
+    }
+    return contact;
+  });
+  storeContacts();
+  return HttpResponse.json(editedContact)
+});

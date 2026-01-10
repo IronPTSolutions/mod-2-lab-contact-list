@@ -1,8 +1,8 @@
 
 import { setupWorker } from 'msw/browser';
-import { handleList } from './contacts';
+import * as ContactsHandlers from './contacts';
 
-const worker = setupWorker(handleList);
+const worker = setupWorker(...Object.values(ContactsHandlers));
 
 export default worker;
 

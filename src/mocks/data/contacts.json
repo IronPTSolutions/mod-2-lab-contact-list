@@ -5,6 +5,7 @@
     "lastName": "Doe",
     "avatar": "https://i.pravatar.cc/150?u=john.doe@example.com",
     "email": "john.doe@example.com",
+    "phoneNumber": "+1-202-555-0101",
     "categories": [
       "work"
     ],
@@ -17,6 +18,7 @@
     "lastName": "Smith",
     "avatar": "https://i.pravatar.cc/150?u=anna.smith@example.com",
     "email": "anna.smith@example.com",
+    "phoneNumber": "+44-20-7946-0102",
     "categories": [
       "friends"
     ],
@@ -29,12 +31,13 @@
     "lastName": "Gomez",
     "avatar": "https://i.pravatar.cc/150?u=carlos.gomez@example.com",
     "email": "carlos.gomez@example.com",
+    "phoneNumber": "+34-91-555-0103",
     "categories": [
       "uni",
       "friends"
     ],
     "dateOfBirth": "1995-01-18",
-    "favorite": true
+    "favorite": false
   },
   {
     "id": "d4a1f9c5-6e8a-4b0e-9d52-04d7bac4f004",
@@ -42,6 +45,7 @@
     "lastName": "Brown",
     "avatar": "https://i.pravatar.cc/150?u=emily.brown@example.com",
     "email": "emily.brown@example.com",
+    "phoneNumber": "+1-303-555-0104",
     "categories": [
       "work"
     ],
@@ -54,6 +58,7 @@
     "lastName": "Rossi",
     "avatar": "https://i.pravatar.cc/150?u=luca.rossi@example.com",
     "email": "luca.rossi@example.com",
+    "phoneNumber": "+39-06-555-0105",
     "categories": [
       "friends"
     ],
@@ -66,12 +71,13 @@
     "lastName": "Lopez",
     "avatar": "https://i.pravatar.cc/150?u=maria.lopez@example.com",
     "email": "maria.lopez@example.com",
+    "phoneNumber": "+52-55-555-0106",
     "categories": [
       "work",
       "friends"
     ],
     "dateOfBirth": "1991-03-14",
-    "favorite": true
+    "favorite": false
   },
   {
     "id": "07d4c2f8-9b1d-4e3b-a085-07e4cef7f007",
@@ -79,6 +85,7 @@
     "lastName": "Wilson",
     "avatar": "https://i.pravatar.cc/150?u=david.wilson@example.com",
     "email": "david.wilson@example.com",
+    "phoneNumber": "+1-415-555-0107",
     "categories": [
       "work"
     ],
@@ -91,6 +98,7 @@
     "lastName": "Martinez",
     "avatar": "https://i.pravatar.cc/150?u=sofia.martinez@example.com",
     "email": "sofia.martinez@example.com",
+    "phoneNumber": "+54-11-555-0108",
     "categories": [
       "uni"
     ],
@@ -103,11 +111,12 @@
     "lastName": "Taylor",
     "avatar": "https://i.pravatar.cc/150?u=james.taylor@example.com",
     "email": "james.taylor@example.com",
+    "phoneNumber": "+1-617-555-0109",
     "categories": [
       "friends"
     ],
     "dateOfBirth": "1990-10-27",
-    "favorite": true
+    "favorite": false
   },
   {
     "id": "3af7f52b-2e40-416e-d3b8-10b1b2faf010",
@@ -115,6 +124,7 @@
     "lastName": "Kovac",
     "avatar": "https://i.pravatar.cc/150?u=nina.kovac@example.com",
     "email": "nina.kovac@example.com",
+    "phoneNumber": "+385-1-555-0110",
     "categories": [
       "work"
     ],
@@ -127,6 +137,7 @@
     "lastName": "Anderson",
     "avatar": "https://i.pravatar.cc/150?u=tom.anderson@example.com",
     "email": "tom.anderson@example.com",
+    "phoneNumber": "+1-512-555-0111",
     "categories": [
       "friends",
       "work"
@@ -140,11 +151,12 @@
     "lastName": "Muller",
     "avatar": "https://i.pravatar.cc/150?u=laura.muller@example.com",
     "email": "laura.muller@example.com",
+    "phoneNumber": "+49-30-555-0112",
     "categories": [
       "uni"
     ],
     "dateOfBirth": "1997-05-11",
-    "favorite": true
+    "favorite": false
   },
   {
     "id": "6d1a285e-5173-4491-06eb-139ee50df013",
@@ -152,6 +164,7 @@
     "lastName": "Hassan",
     "avatar": "https://i.pravatar.cc/150?u=ahmed.hassan@example.com",
     "email": "ahmed.hassan@example.com",
+    "phoneNumber": "+20-2-555-0113",
     "categories": [
       "work"
     ],
@@ -164,11 +177,12 @@
     "lastName": "White",
     "avatar": "https://i.pravatar.cc/150?u=olivia.white@example.com",
     "email": "olivia.white@example.com",
+    "phoneNumber": "+1-212-555-0114",
     "categories": [
       "friends"
     ],
     "dateOfBirth": "1996-12-19",
-    "favorite": true
+    "favorite": false
   },
   {
     "id": "8f3c4a70-7395-46b3-28ad-159ce72ff015",
@@ -176,6 +190,7 @@
     "lastName": "Novak",
     "avatar": "https://i.pravatar.cc/150?u=peter.novak@example.com",
     "email": "peter.novak@example.com",
+    "phoneNumber": "+420-2-555-0115",
     "categories": [
       "work",
       "friends"
@@ -189,6 +204,7 @@
     "lastName": "Ricci",
     "avatar": "https://i.pravatar.cc/150?u=isabella.ricci@example.com",
     "email": "isabella.ricci@example.com",
+    "phoneNumber": "+39-02-555-0116",
     "categories": [
       "uni"
     ],
@@ -201,11 +217,12 @@
     "lastName": "King",
     "avatar": "https://i.pravatar.cc/150?u=daniel.king@example.com",
     "email": "daniel.king@example.com",
+    "phoneNumber": "+1-702-555-0117",
     "categories": [
       "work"
     ],
     "dateOfBirth": "1986-06-17",
-    "favorite": true
+    "favorite": false
   },
   {
     "id": "b26f7da3-a6c8-49e6-5be0-189a0a5ff018",
@@ -213,6 +230,7 @@
     "lastName": "Petrov",
     "avatar": "https://i.pravatar.cc/150?u=eva.petrov@example.com",
     "email": "eva.petrov@example.com",
+    "phoneNumber": "+7-495-555-0118",
     "categories": [
       "friends"
     ],
@@ -225,6 +243,7 @@
     "lastName": "Johnson",
     "avatar": "https://i.pravatar.cc/150?u=mark.johnson@example.com",
     "email": "mark.johnson@example.com",
+    "phoneNumber": "+1-919-555-0119",
     "categories": [
       "work"
     ],
@@ -237,6 +256,7 @@
     "lastName": "Dubois",
     "avatar": "https://i.pravatar.cc/150?u=clara.dubois@example.com",
     "email": "clara.dubois@example.com",
+    "phoneNumber": "+33-1-555-0120",
     "categories": [
       "friends",
       "uni"
